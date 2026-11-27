@@ -219,7 +219,7 @@ def _scenario(app: Application, verbose: bool) -> dict[str, object]:
     if verbose:
         _line("容量 / 已分配", f"{stats['capacity']} / {stats['allocated']}")
         _line(
-            "已验票 / 已确认 / 候补",
+            "验票/确认/候补",
             f"{stats['checked_in']} / {stats['confirmed']} / {stats['waitlisted']}",
         )
         _line("到场率", stats["attendance_text"])
