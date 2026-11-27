@@ -4,6 +4,8 @@
 组件图、活动图、状态图、时序图）。纯 Python 标准库实现，桌面界面使用
 tkinter，数据保存在 SQLite，不依赖第三方运行库。
 
+远程仓库：<https://github.com/ysf-ui/xianchangtong>
+
 ## 功能概览
 
 - 参与者自助注册、登录、退出；退出即撤销服务端会话，旧令牌立刻失效。
